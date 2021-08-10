@@ -1,3 +1,8 @@
+*We need to think of more questions for the last section of this*
+
+
+
+
 ## log in, log out
 1. Given that I'm coming to ChoreBunny for the first time.
   * When I navigate to the `/` page
