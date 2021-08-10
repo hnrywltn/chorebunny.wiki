@@ -5,7 +5,7 @@
 * The user can then check their profile to see what tasks have been set up and what chore has been completed.
 
 # Bunny
-* Bunnies are users who decide to becomes a bunny to complete a chore for another user. 
+* Bunnies are users who decide to become a bunny to complete a chore for another user. 
 * The bunnies are able to see what chore has been requested from them once a user requests them. 
 * The bunnies are able to edit their bio.
 * The bunnies are able to set what Category/Chore they are able to do. 
