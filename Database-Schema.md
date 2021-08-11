@@ -16,7 +16,7 @@
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
-### Associations
+#### Associations
 - hasMany `chores`
 - hasMany `pricing`
 ​
@@ -35,11 +35,11 @@
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
-### Associations
+#### Associations
 - belongsTo `users`
 - belongsTo `chores`
 ​
-## Pricing
+## pricing
 | column name | data type | details | key |
 | ----------- | --------- | ------- | --- |
 | id | integer | NOT NULL | PK |
@@ -49,7 +49,7 @@
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
-### Associations
+#### Associations
 - belongsTo `users`
 - belongsTo `choreTypes`
 ​
@@ -63,5 +63,5 @@
 | created_at | timestamp | NOT NULL | |
 | updated_at | timestamp | NOT NULL | |
 ​
-### Associations
+#### Associations
 - belongsTo `pricing`
